@@ -13,16 +13,5 @@ export default ({ env }) => ({
         },
       },
     },
-   
-   
-    // (opcional) UI del media library que ya tienes
-    'cloudinary-media-library': {
-      enabled: true,
-      config: {
-        cloudName: env('CLOUDINARY_NAME'),
-        apiKey: env('CLOUDINARY_KEY'),
-        apiSecret: env('CLOUDINARY_KEY'),
-      },
-    },
    });
    
